@@ -3,6 +3,12 @@ Welcome to the jessyink-doc wiki!
 Jessy ink documentation
 Español - English
 
+== Donate to the project ==
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JCBYJG2SJ3MU8)
+
+
+---
 
 
 Jessyink modes
